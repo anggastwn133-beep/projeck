@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEB ANGGA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- NAVIGATION BAR -->
+    <div class="container-navbar">
+      <ul class="ul-navbar">
+        <li class="li-navbar">
+          <a href="#home" class="a-navbar" onclick="showSection('home')">HOME</a>
+        </li>
+        <li class="li-navbar">
+          <a href="#about" class="a-navbar" onclick="showSection('about')">ABOUT ME</a>
+        </li>
+        <li class="li-navbar">
+          <a href="#contact" class="a-navbar" onclick="showSection('contact')">CONTACT ME</a>
+        </li>
+      </ul>
+    </div>
+    <!-- NAVIGATION BAR END -->
+
+    <!-- HOME SECTION -->
+    <div id="home" class="content-section">
+      <div class="container-content">
+        <a href="https://youtube.com" class="a-content">
+          <img src="logo yt.png" class="img-content" alt="YouTube Logo" />
+          <p>MAMPIR KE YOUTUBE YU!</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div id="about" class="content-section" style="display: none;">
+      <div class="container-content">
+        <a href="https://www.instagram.com/_anggastwn27" class="a-content">
+          <img src="logo ig.png" class="img-content" alt="Instagram Logo" />
+          <p>INI AKUN IG AKU!</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <div id="contact" class="content-section" style="display: none;">
+      <div class="container-content">
+        <a href="https://wa.me/6285165173743" class="a-content">
+          <img src="logo wa.png" class="img-content" alt="WhatsApp Logo" />
+          <p>INI WA AKU!</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="container-footer">
+      <h1 class="h1-footer">Website ini Dibuat Sepenuh Hati</h1>
+    </div>
+    <!-- FOOTER END -->
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      // Hide all sections
+      const sections = document.querySelectorAll('.content-section');
+      sections.forEach(section => {
+        section.style.display = 'none';
+      });
+      
+      // Show selected section
+      document.getElementById(sectionId).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
